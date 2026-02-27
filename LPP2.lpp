@@ -1,0 +1,8 @@
+Real r, a
+
+Inicio
+  Escriba "Radio: "
+  Lea r
+  a <- 3.1416 * r * r
+  Escriba "Area: ", a
+Fin

@@ -1,0 +1,15 @@
+Real a, b, aux
+
+Inicio
+  Escriba "Ingrese valor de a: "
+  Lea a
+  Escriba "Ingrese valor de b: "
+  Lea b
+  
+  // Proceso de intercambio
+  aux <- a
+  a <- b
+  b <- aux
+  
+  Escriba "Valores intercambiados -> a: ", a, " | b: ", b
+Fin
